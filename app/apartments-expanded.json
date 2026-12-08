@@ -277,7 +277,7 @@
         },
         {
           "min": 1386,
-          "max": 1834,
+          "max": 1835,
           "observedAt": "2026-12-08",
           "bedroom": 2
         }
@@ -1038,14 +1038,14 @@
       "routeSourceUrl": "https://www.openstreetmap.org/copyright",
       "priceReviewCandidates": [
         {
-          "min": 1224,
-          "max": 1410,
+          "min": 1385,
+          "max": 1594,
           "observedAt": "2026-12-08",
           "bedroom": 1
         },
         {
-          "min": 1224,
-          "max": 2177,
+          "min": 1385,
+          "max": 2093,
           "observedAt": "2026-12-08",
           "bedroom": 2
         }
@@ -2508,7 +2508,7 @@
         },
         {
           "min": 1565,
-          "max": 1696,
+          "max": 1655,
           "observedAt": "2026-12-08",
           "bedroom": 2
         }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-08T00:34:12.508Z",
+    "checkedAt": "2026-12-08T22:27:15.349Z",
     "curatedAt": "2026-09-04",
     "discoveryCheckedAt": "2026-09-04",
     "coverageDefinition": "Researched apartment communities with public 1BR or 2BR information whose refreshed OSRM/OpenStreetMap no-traffic route plus a 30% planning buffer is at most 40 minutes to Sixes Elementary. This is not live traffic and is not a guaranteed feed of every individual available unit.",
@@ -38,7 +38,7 @@
       "status": "partial",
       "method": "Daily best-effort checks of configured primary pricing/source pages plus one refreshed OSRM/OpenStreetMap route matrix. Generic price hints are review-only and never overwrite curated rents; undated deals stop displaying as current after seven days unless reconfirmed."
     },
-    "lastSuccessfulCheckAt": "2026-12-08T00:34:12.508Z",
+    "lastSuccessfulCheckAt": "2026-12-08T22:27:15.349Z",
     "manualAudit": {
       "completedAt": "2026-09-04",
       "communitiesReviewed": 46,
@@ -347,13 +347,13 @@
       "lastSourceSuccess": "2026-12-08",
       "priceReviewCandidates": [
         {
-          "min": 1639,
+          "min": 1584,
           "max": 2102,
           "observedAt": "2026-12-08",
           "bedroom": 1
         },
         {
-          "min": 1639,
+          "min": 1584,
           "max": 2102,
           "observedAt": "2026-12-08",
           "bedroom": 2
