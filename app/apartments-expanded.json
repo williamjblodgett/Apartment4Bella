@@ -170,11 +170,24 @@
       "imageSource": "Official property website",
       "priceConfidence": "official",
       "verifiedAt": "2026-09-04",
-      "detectedDeal": null,
+      "detectedDeal": "Up to 10 weeks free",
       "lastSourceCheck": "2026-12-16",
-      "lastSourceSuccess": "2026-12-15",
-      "sourceCheckStatus": "error",
-      "priceReviewCandidates": [],
+      "lastSourceSuccess": "2026-12-16",
+      "sourceCheckStatus": "reachable_unparsed",
+      "priceReviewCandidates": [
+        {
+          "min": 1435,
+          "max": 1520,
+          "observedAt": "2026-12-16",
+          "bedroom": 1
+        },
+        {
+          "min": 1435,
+          "max": 1748,
+          "observedAt": "2026-12-16",
+          "bedroom": 2
+        }
+      ],
       "routeReviewCandidate": null,
       "routeObservedAt": "2026-12-16",
       "routeSource": "OSRM route using OpenStreetMap road data",
@@ -183,8 +196,7 @@
       "auditNote": "Live rents, the official move-in offer, mandatory service bundle, pet terms, and review snapshot were rechecked.",
       "auditedAt": "2026-09-04",
       "withinDriveLimit": true,
-      "dealStatus": "expired",
-      "sourceCheckError": "fetch failed"
+      "dealStatus": "expired"
     },
     {
       "id": "canton-mill-lofts",
@@ -355,11 +367,24 @@
       ],
       "priceConfidence": "official",
       "verifiedAt": "2026-09-04",
-      "detectedDeal": null,
+      "detectedDeal": "2 months free",
       "lastSourceCheck": "2026-12-16",
-      "lastSourceSuccess": "2026-12-15",
-      "sourceCheckStatus": "error",
-      "priceReviewCandidates": [],
+      "lastSourceSuccess": "2026-12-16",
+      "sourceCheckStatus": "reachable_unparsed",
+      "priceReviewCandidates": [
+        {
+          "min": 1535,
+          "max": 1700,
+          "observedAt": "2026-12-16",
+          "bedroom": 1
+        },
+        {
+          "min": 1535,
+          "max": 2350,
+          "observedAt": "2026-12-16",
+          "bedroom": 2
+        }
+      ],
       "routeReviewCandidate": null,
       "routeObservedAt": "2026-12-16",
       "routeSource": "OSRM route using OpenStreetMap road data",
@@ -368,8 +393,7 @@
       "auditNote": "Official floor plans and the current move-in promotion were rechecked. Pet dollar amounts remain third-party and should be confirmed.",
       "auditedAt": "2026-09-04",
       "withinDriveLimit": true,
-      "dealStatus": "expired",
-      "sourceCheckError": "fetch failed"
+      "dealStatus": "expired"
     },
     {
       "id": "district-etowah",
@@ -1014,13 +1038,13 @@
       "routeSourceUrl": "https://www.openstreetmap.org/copyright",
       "priceReviewCandidates": [
         {
-          "min": 1385,
+          "min": 1371,
           "max": 1585,
           "observedAt": "2026-12-16",
           "bedroom": 1
         },
         {
-          "min": 1385,
+          "min": 1371,
           "max": 2170,
           "observedAt": "2026-12-16",
           "bedroom": 2
@@ -2088,9 +2112,16 @@
       "verifiedAt": "2026-09-04",
       "detectedDeal": null,
       "lastSourceCheck": "2026-12-16",
-      "lastSourceSuccess": "2026-12-15",
-      "sourceCheckStatus": "error",
-      "priceReviewCandidates": [],
+      "lastSourceSuccess": "2026-12-16",
+      "sourceCheckStatus": "reachable_unparsed",
+      "priceReviewCandidates": [
+        {
+          "min": 1192,
+          "max": 1353,
+          "observedAt": "2026-12-16",
+          "bedroom": 1
+        }
+      ],
       "routeReviewCandidate": null,
       "routeObservedAt": "2026-12-16",
       "routeSource": "OSRM route using OpenStreetMap road data",
@@ -2098,8 +2129,7 @@
       "auditStatus": "limited_public_data",
       "auditNote": "Official plan starts are shown; whether mandatory charges are included is not disclosed, and no renter-rating score is currently available.",
       "auditedAt": "2026-09-04",
-      "withinDriveLimit": true,
-      "sourceCheckError": "fetch failed"
+      "withinDriveLimit": true
     },
     {
       "id": "riverstock",
@@ -2258,11 +2288,24 @@
       ],
       "priceConfidence": "official",
       "verifiedAt": "2026-09-04",
-      "detectedDeal": null,
+      "detectedDeal": "6 weeks free",
       "lastSourceCheck": "2026-12-16",
-      "lastSourceSuccess": "2026-12-15",
-      "sourceCheckStatus": "error",
-      "priceReviewCandidates": [],
+      "lastSourceSuccess": "2026-12-16",
+      "sourceCheckStatus": "reachable_unparsed",
+      "priceReviewCandidates": [
+        {
+          "min": 1452,
+          "max": 1592,
+          "observedAt": "2026-12-16",
+          "bedroom": 1
+        },
+        {
+          "min": 1452,
+          "max": 2049,
+          "observedAt": "2026-12-16",
+          "bedroom": 2
+        }
+      ],
       "routeReviewCandidate": null,
       "routeObservedAt": "2026-12-16",
       "routeSource": "OSRM route using OpenStreetMap road data",
@@ -2271,8 +2314,7 @@
       "auditNote": "Current official ranges, all-homes promotion, amenities, access features, pet terms, and review snapshot were rechecked.",
       "auditedAt": "2026-09-04",
       "withinDriveLimit": true,
-      "dealStatus": "expired",
-      "sourceCheckError": "fetch failed"
+      "dealStatus": "expired"
     },
     {
       "id": "cherokee-summit",
@@ -2459,13 +2501,13 @@
       "sourceCheckStatus": "reachable_unparsed",
       "priceReviewCandidates": [
         {
-          "min": 1595,
+          "min": 1627,
           "max": null,
           "observedAt": "2026-12-16",
           "bedroom": 1
         },
         {
-          "min": 1595,
+          "min": 1627,
           "max": 1662,
           "observedAt": "2026-12-16",
           "bedroom": 2
@@ -2569,11 +2611,24 @@
       ],
       "priceConfidence": "official",
       "verifiedAt": "2026-09-04",
-      "detectedDeal": null,
+      "detectedDeal": "5 months free + waived application and administration fees",
       "lastSourceCheck": "2026-12-16",
-      "lastSourceSuccess": "2026-12-15",
-      "sourceCheckStatus": "error",
-      "priceReviewCandidates": [],
+      "lastSourceSuccess": "2026-12-16",
+      "sourceCheckStatus": "reachable_unparsed",
+      "priceReviewCandidates": [
+        {
+          "min": 1355,
+          "max": 2271,
+          "observedAt": "2026-12-16",
+          "bedroom": 1
+        },
+        {
+          "min": 1355,
+          "max": 2816,
+          "observedAt": "2026-12-16",
+          "bedroom": 2
+        }
+      ],
       "routeReviewCandidate": null,
       "routeObservedAt": "2026-12-16",
       "routeSource": "OSRM route using OpenStreetMap road data",
@@ -2583,8 +2638,7 @@
       "auditedAt": "2026-09-04",
       "dealLastSeenAt": "2026-09-04",
       "withinDriveLimit": true,
-      "dealStatus": "candidate_mismatch",
-      "sourceCheckError": "fetch failed"
+      "dealStatus": "candidate_mismatch"
     },
     {
       "id": "brookstone-acworth",
